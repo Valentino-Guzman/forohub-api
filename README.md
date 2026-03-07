@@ -147,18 +147,6 @@ DELETE /topicos/{id}
 
 ---
 
-## Documentación de la API
-
-Swagger está disponible en:
-
-```
-http://localhost:8080/swagger-ui.html
-```
-
-Desde allí es posible visualizar y probar todos los endpoints de la API.
-
----
-
 ## Base de datos
 
 La aplicación utiliza **MySQL** para el almacenamiento de datos y **Flyway** para gestionar las migraciones de la base de datos.
@@ -170,28 +158,5 @@ src/main/resources/db/migration
 ```
 
 Esto permite mantener versionado el esquema de la base de datos y facilitar su evolución.
-
----
-
-## Mejoras futuras
-
-* Sistema de respuestas a los tópicos
-* Implementación de roles y permisos (ADMIN / USER)
-* Paginación y filtrado avanzado
-* Sistema de búsqueda de tópicos
-* Despliegue con **Docker**
-* Integración con un frontend
-
----
-
-## Autor
-
-**Valentino Guzmán**
-
-GitHub
-https://github.com/Valentino-Guzman
-
-Portfolio
-https://valentino-guzman.github.io/portfolio/
 
 ---
