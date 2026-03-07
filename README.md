@@ -34,28 +34,6 @@ Este proyecto sigue una **arquitectura por capas**, separando claramente las res
 * **Maven**
 ---
 
-## Estructura del proyecto
-
-```
-src
- └── main
-     ├── java
-     │   └── com.alura.forohub
-     │        ├── controller
-     │        ├── domain
-     │        │    ├── curso
-     │        │    ├── topico
-     │        │    └── usuario
-     │        ├── repository
-     │        ├── security
-     │        └── service
-     └── resources
-         ├── application.properties
-         └── db/migration
-```
-
----
-
 ## Instalación y ejecución
 
 ### 1. Clonar el repositorio
